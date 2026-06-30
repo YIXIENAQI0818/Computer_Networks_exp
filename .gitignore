@@ -1,0 +1,15 @@
+# Compressed archives
+*.zip
+*.rar
+*.7z
+
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE files
+.vs/
+.vscode/
+.idea/
